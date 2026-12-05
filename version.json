@@ -1,11 +1,9 @@
 {
-  "version": "1.0.46",
-  "build": 147,
+  "version": "1.0.47",
+  "build": 148,
   "notes": [
-    "Riptide now runs on a licence key. Sign in with Discord at getriptidetoday.web.app/license to get yours, then install with --key or paste it when the installer asks.",
-    "One key per Discord account, valid on up to two Macs. Machines can be reset yourself from the licence page.",
-    "A suspended licence still executes scripts, but Script Hub, the AI assistant and MCP are switched off. A banned licence or a banned machine cannot run Riptide.",
-    "The app remembers its last successful check, so a short outage or an offline trip does not lock you out; after seven days without a check it asks for a connection.",
+    "Fixed the executor handshake key mismatch introduced by the previous release build — scripts now execute after updating.",
+    "Infinite Yield in the Script Hub now loads the current upstream source instead of a placeholder that only printed 'ready'.",
     "Requires Roblox 0.749.0.7491426, the latest supported build, with sUNC passing 86/86. Re-run the install script if you are on another build - it pins the right one."
   ],
   "installer_url": "https://raw.githubusercontent.com/larperiphoneboi/riptide-installer/main/install.sh",
