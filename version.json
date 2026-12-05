@@ -1,10 +1,11 @@
 {
   "version": "1.0.47",
-  "build": 148,
+  "build": 149,
   "notes": [
-    "Fixed the executor handshake key mismatch introduced by the previous release build — scripts now execute after updating.",
-    "Infinite Yield in the Script Hub now loads the current upstream source instead of a placeholder that only printed 'ready'.",
-    "Requires Roblox 0.749.0.7491426, the latest supported build, with sUNC passing 86/86. Re-run the install script if you are on another build - it pins the right one."
+    "Fixed script execution on Roblox 0.749.0.7491426. The previous payload shipped stale 748 offsets, so scripts queued but never executed, and it paired a 1.0.46 GUI with a 1.0.47 handshake key, which is why Execute failed with no acknowledgement.",
+    "This build is the correct pair: 749 offsets verified against the live client (0 of 61 stale) and matching GUI/dylib handshake keys.",
+    "Requires Roblox 0.749.0.7491426. Re-run the install script if you are on another build - it pins the right one.",
+    "If scripts still do not run, quit Roblox completely, then relaunch Riptide and press Execute."
   ],
   "installer_url": "https://raw.githubusercontent.com/larperiphoneboi/riptide-installer/main/install.sh",
   "roblox_pin": "0.749.0.7491426"

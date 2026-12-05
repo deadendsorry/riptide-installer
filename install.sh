@@ -14,15 +14,15 @@ CHECK="${OKC}✓${NC}"; CROSS="${BADC}✕${NC}"; INFO="${DIM}›${NC}"; WARN="${
 GUT='  '                   # every line shares this left gutter
 RULE_W=52                  # hairline width
 
-RIPTIDE_VERSION="1.0.46"
+RIPTIDE_VERSION="1.0.47"
 # What this is: the Riptide app bundle (the editor GUI plus the executor
 # dylib), zipped. It is attached to a release in this same public installer
 # repo, so the download needs no account and no token — unlike the executor's
 # own repository, which is private and therefore cannot serve the payload.
 # The zip is checksummed by PAYLOAD_MD5 below, and that check runs before
 # anything is installed.
-PAYLOAD_URL="https://github.com/larperiphoneboi/riptide-installer/releases/download/v1.0.46/Riptide-1.0.46.zip"
-PAYLOAD_MD5="5a5c41517fd65860b54d05d1e6467776"
+PAYLOAD_URL="https://github.com/larperiphoneboi/riptide-installer/releases/download/v1.0.47/Riptide-1.0.47-rbx0749.zip"
+PAYLOAD_MD5="dc67684cb7e54aa89e35e4b63a23d151"
 RBX_VERSION="version-b1d67a8b6a484cff"
 RBX_PLAYER="0.749.0.7491426"
 RBX_URL="https://setup.rbxcdn.com/mac/${RBX_VERSION}-RobloxPlayer.zip"
