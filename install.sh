@@ -23,10 +23,10 @@ RIPTIDE_VERSION="1.0.46"
 # anything is installed.
 PAYLOAD_URL="https://github.com/larperiphoneboi/riptide-installer/releases/download/v1.0.46/Riptide-1.0.46.zip"
 PAYLOAD_MD5="5a5c41517fd65860b54d05d1e6467776"
-RBX_VERSION="version-445548190fe44ee2"
-RBX_PLAYER="0.748.0.7481526"
+RBX_VERSION="version-b1d67a8b6a484cff"
+RBX_PLAYER="0.749.0.7491426"
 RBX_URL="https://setup.rbxcdn.com/mac/${RBX_VERSION}-RobloxPlayer.zip"
-RBX_MD5="0e880042812981843c57f63b1f5a51dc"
+RBX_MD5="1b2591dac47736629e7f71168b388fdc"
 INSTALLER_URL="https://riptide-lander.web.app/install.sh"
 
 if [ -w "/Applications" ]; then
