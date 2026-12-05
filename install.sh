@@ -27,7 +27,7 @@ RBX_VERSION="version-b1d67a8b6a484cff"
 RBX_PLAYER="0.749.0.7491426"
 RBX_URL="https://setup.rbxcdn.com/mac/${RBX_VERSION}-RobloxPlayer.zip"
 RBX_MD5="1b2591dac47736629e7f71168b388fdc"
-INSTALLER_URL="https://riptide-lander.web.app/install.sh"
+INSTALLER_URL="https://raw.githubusercontent.com/larperiphoneboi/riptide-installer/main/install.sh"
 
 if [ -w "/Applications" ]; then
   APP_DIR="/Applications"
